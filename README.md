@@ -38,6 +38,7 @@
 |[**Phone Books**](https://www.phonebooks.com/)|
 |[**This Number**](https://www.thisnumber.com/)|
 |[**Phoneinfoga**](https://demo.phoneinfoga.crvx.fr/#/)|
+|[**WhoseNo**](https://www.whoseno.com/) — Segnalazioni di spam e truffe lasciate dagli utenti, 27 paesi. Gratuito, con pubblicità. / *User-submitted spam and scam reports, 27 countries. Free, ad-supported.*|
 |[**UserSearch**](https://usersearch.com/) — Numeri di telefono, email e nomi utente con fonti premium integrate; accesso completo con account e dati premium a pagamento. Alcune ricerche di nomi utente non richiedono un account. / *Phone, email and username research with integrated premium sources; full access requires an account and premium data is paid. Some username checks need no account.*|
 
 ## Analisi Celle Telefoniche/*Mobile Cell Analysis*
